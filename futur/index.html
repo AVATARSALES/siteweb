@@ -283,6 +283,70 @@
     .bgv div{animation:none;} .bgv div:first-child{opacity:1;}
     html{scroll-behavior:auto;} .arcade-top .live::before{animation:none;}
   }
+
+  .hero .sub{font-size:clamp(18px,2.2vw,24px);color:#fff;font-weight:500;margin:18px 0 22px;max-width:560px;}
+  .hero .micro{color:var(--muted);font-size:14px;margin-top:14px;max-width:560px;}
+  .hero .cta-row .btn{font-size:21px;padding:15px 34px;box-shadow:0 10px 34px rgba(255,107,0,.35);}
+  .ba{display:grid;gap:10px;max-width:980px;}
+  .ba-h,.ba-r{display:grid;grid-template-columns:185px 1fr 1fr;gap:10px;align-items:stretch;}
+  .ba-h div{font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:1px;font-size:20px;padding:6px 18px;}
+  .ba-h .b{color:var(--red);} .ba-h .a{color:var(--green);}
+  .ba-r>div{padding:16px 18px;border-radius:12px;font-size:15.5px;line-height:1.45;}
+  .ba-r .k{font-family:var(--display);font-style:italic;font-weight:700;text-transform:uppercase;letter-spacing:1px;font-size:18px;color:var(--cyan);display:flex;align-items:center;padding-left:6px;}
+  .ba-r .b{background:rgba(255,77,94,.06);border:1px solid rgba(255,77,94,.22);color:var(--muted);}
+  .ba-r .a{background:rgba(43,214,123,.08);border:1px solid rgba(43,214,123,.35);color:#fff;font-weight:500;}
+  .ba-r .b::before{content:"✕ ";color:var(--red);font-weight:700;} .ba-r .a::before{content:"✓ ";color:var(--green);font-weight:700;}
+  .after-cta{margin-top:30px;display:flex;justify-content:center;}
+  .who{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  .whoc{padding:30px 28px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);display:flex;flex-direction:column;}
+  .whoc h3{font-size:30px;color:var(--orange);margin-bottom:14px;}
+  .whoc ul{list-style:none;display:grid;gap:12px;margin-bottom:24px;flex:1;}
+  .whoc li{padding-left:28px;position:relative;color:var(--text);font-size:16px;}
+  .whoc li::before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:700;}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:st;}
+  .step{position:relative;padding:26px 22px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);}
+  .step::before{counter-increment:st;content:counter(st);position:absolute;right:14px;top:2px;font-family:var(--display);font-style:italic;font-weight:800;font-size:76px;line-height:1;color:rgba(255,255,255,.06);}
+  .step .when{font-family:var(--display);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:14px;color:var(--cyan);}
+  .step h3{font-size:26px;margin:8px 0;color:#fff;} .step p{color:var(--muted);font-size:15px;}
+  .bill{display:inline-flex;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--panel);margin:0 0 26px;}
+  .bill div{cursor:pointer;padding:9px 20px;border-radius:999px;font-weight:700;font-size:14.5px;color:var(--muted);transition:.2s;user-select:none;}
+  .bill div.on{background:var(--cyan);color:#04101f;}
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch;}
+  .plan{position:relative;padding:32px 26px 28px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);display:flex;flex-direction:column;}
+  .plan.hot{border-color:var(--orange);background:radial-gradient(500px 240px at 50% 0,rgba(255,107,0,.14),transparent 70%),var(--panel2);box-shadow:0 18px 60px rgba(255,107,0,.16);}
+  .plan .ribbon{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--orange);color:#fff;font-family:var(--display);font-weight:800;font-style:italic;text-transform:uppercase;letter-spacing:1.5px;font-size:14px;padding:4px 16px;border-radius:999px;white-space:nowrap;}
+  .plan h3{font-size:34px;color:#fff;} .plan .who2{color:var(--muted);font-size:14.5px;margin:6px 0 18px;min-height:44px;}
+  .plan .price{font-family:var(--display);font-style:italic;font-weight:800;line-height:1;color:#fff;font-size:58px;}
+  .plan .price small{font-size:20px;color:var(--muted);font-weight:700;margin-right:6px;text-transform:uppercase;}
+  .plan .price span{font-size:30px;margin-left:2px;}
+  .plan .per{color:var(--muted);font-size:13.5px;margin:6px 0 20px;}
+  .plan ul{list-style:none;display:grid;gap:10px;margin-bottom:26px;flex:1;}
+  .plan li{padding-left:26px;position:relative;font-size:15.5px;} .plan li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700;}
+  .plan li:first-child{font-weight:700;color:#fff;}
+  .opts2{margin-top:22px;display:grid;gap:8px;color:var(--muted);font-size:15px;max-width:760px;}
+  .opts2 p::before{content:"+ ";color:var(--orange);font-weight:700;}
+  .faq{max-width:820px;display:grid;gap:10px;}
+  .faq details{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:0 20px;transition:border-color .2s;}
+  .faq details[open]{border-color:var(--cyan);}
+  .faq summary{list-style:none;cursor:pointer;padding:18px 28px 18px 0;font-weight:700;font-size:17px;position:relative;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:26px;color:var(--orange);font-weight:400;}
+  .faq details[open] summary::after{content:"–";}
+  .faq details p{padding:0 0 18px;color:var(--muted);font-size:16px;}
+  .stk{display:none;}
+  @media(max-width:980px){
+    .who,.plans{grid-template-columns:minmax(0,1fr);} .steps{grid-template-columns:1fr 1fr;}
+    .ba-h{display:none;} .ba-r{grid-template-columns:1fr;gap:6px;margin-bottom:14px;} .ba-r .k{padding:4px 2px 0;}
+  }
+  @media(max-width:640px){
+    .steps{grid-template-columns:1fr;}
+    .stk{position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(6,11,22,.92);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:block;transform:translateY(110%);transition:transform .3s;}
+    .stk.on{transform:none;} .stk .btn{width:100%;}
+    footer{padding-bottom:80px;}
+    .plan .price{font-size:52px;}
+    .plan .btn,.after-cta .btn{font-size:17px;padding:13px 14px;white-space:nowrap;}
+    .whoc .btn{font-size:17px;padding:13px 14px;}
+  }
 </style>
 </head>
 <body>
@@ -313,6 +377,9 @@
     <div>
       <span class="tag" data-i="heroTag">Serious Games 3D pour la formation commerciale</span>
       <h1 data-i="heroH1">Entraînez intensivement vos futurs commerciaux <em>en conditions réelles</em></h1>
+      <p class="sub" data-i="heroSub"></p>
+      <div class="cta-row"><a class="btn btn-primary" href="https://calendly.com/regis-malonga/prise-de-contact" target="_blank" rel="noopener" data-i="heroCta">Prendre rendez-vous</a></div>
+      <p class="micro" data-i="heroMicro"></p>
       <div class="stats">
         <div><strong>+20</strong><span data-i="st1">jeux clé en main 3D</span></div>
         <div><strong>6</strong><span data-i="st2">univers métier</span></div>
@@ -362,6 +429,39 @@
   </div>
 </div>
 
+
+<section class="block" id="transformation">
+  <div class="wrap">
+    <div class="head">
+      <span class="tag" data-i="baTag">La transformation</span>
+      <h2 data-i="baH2"></h2>
+      <p data-i="baP"></p>
+    </div>
+    <div class="ba">
+      <div class="ba-h"><span></span><div class="b" data-i="baBefore">Avant</div><div class="a" data-i="baAfter">Avec ASA</div></div>
+      <div class="ba-r"><div class="k" data-i="ba1k"></div><div class="b" data-i="ba1b"></div><div class="a" data-i="ba1a"></div></div>
+      <div class="ba-r"><div class="k" data-i="ba2k"></div><div class="b" data-i="ba2b"></div><div class="a" data-i="ba2a"></div></div>
+      <div class="ba-r"><div class="k" data-i="ba3k"></div><div class="b" data-i="ba3b"></div><div class="a" data-i="ba3a"></div></div>
+      <div class="ba-r"><div class="k" data-i="ba4k"></div><div class="b" data-i="ba4b"></div><div class="a" data-i="ba4a"></div></div>
+      <div class="ba-r"><div class="k" data-i="ba5k"></div><div class="b" data-i="ba5b"></div><div class="a" data-i="ba5a"></div></div>
+    </div>
+    <div class="after-cta"><a class="btn btn-primary" href="https://calendly.com/regis-malonga/prise-de-contact" target="_blank" rel="noopener" data-i="baCta">Prendre rendez-vous</a></div>
+  </div>
+</section>
+
+<section class="block" id="pourqui">
+  <div class="wrap">
+    <div class="head">
+      <span class="tag" data-i="whTag">Pour qui</span>
+      <h2 data-i="whH2"></h2>
+      <p data-i="whP"></p>
+    </div>
+    <div class="who">
+      <article class="whoc"><h3 data-i="wh1h"></h3><ul><li data-i="wh1a"></li><li data-i="wh1b"></li><li data-i="wh1c"></li></ul><a class="btn btn-ghost" href="https://calendly.com/regis-malonga/prise-de-contact" target="_blank" rel="noopener" data-i="whCta1">Parler de mon établissement</a></article>
+      <article class="whoc"><h3 data-i="wh2h"></h3><ul><li data-i="wh2a"></li><li data-i="wh2b"></li><li data-i="wh2c"></li></ul><a class="btn btn-primary" href="https://calendly.com/regis-malonga/prise-de-contact" target="_blank" rel="noopener" data-i="whCta2">Former mon équipe commerciale</a></article>
+    </div>
+  </div>
+</section>
 
 <section class="block map" id="quetes">
   <div class="wrap">
@@ -458,6 +558,47 @@
   </div>
 </section>
 
+<section class="block" id="process">
+  <div class="wrap">
+    <div class="head">
+      <span class="tag" data-i="prcTag">Comment ça marche</span>
+      <h2 data-i="prcH2"></h2>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="when" data-i="pc1d"></span><h3 data-i="pc1h"></h3><p data-i="pc1p"></p></div>
+      <div class="step"><span class="when" data-i="pc2d"></span><h3 data-i="pc2h"></h3><p data-i="pc2p"></p></div>
+      <div class="step"><span class="when" data-i="pc3d"></span><h3 data-i="pc3h"></h3><p data-i="pc3p"></p></div>
+      <div class="step"><span class="when" data-i="pc4d"></span><h3 data-i="pc4h"></h3><p data-i="pc4p"></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="tarifs">
+  <div class="wrap">
+    <div class="head">
+      <span class="tag" data-i="tfTag">Tarifs</span>
+      <h2 data-i="tfH2"></h2>
+      <p data-i="tfP"></p>
+    </div>
+    <div class="bill" role="group"><div role="button" tabindex="0" class="on" data-bill="m" data-i="tfM">Mensuel</div><div role="button" tabindex="0" data-bill="y" data-i="tfY">Annuel</div></div>
+    <div class="plans">
+      <article class="plan"><h3 data-i="tf1n"></h3><p class="who2" data-i="tf1w"></p>
+        <div class="price"><small data-i="tfFrom"></small><b data-pm="299" data-py="209">299</b><span>€</span></div><p class="per" data-per></p>
+        <ul><li data-i="tf1g"></li><li data-i="tfUsers"></li><li data-i="tfDash"></li><li data-i="tfCust"></li><li data-i="tfDelay"></li></ul>
+        <a class="btn btn-ghost" href="https://calendly.com/regis-malonga/prise-de-contact" target="_blank" rel="noopener" data-i="tfBtn">Prendre rendez-vous</a></article>
+      <article class="plan hot"><span class="ribbon" data-i="tf2b"></span><h3 data-i="tf2n"></h3><p class="who2" data-i="tf2w"></p>
+        <div class="price"><small data-i="tfFrom"></small><b data-pm="549" data-py="384">549</b><span>€</span></div><p class="per" data-per></p>
+        <ul><li data-i="tf2g"></li><li data-i="tfUsers"></li><li data-i="tfDash"></li><li data-i="tfCust"></li><li data-i="tfDelay"></li></ul>
+        <a class="btn btn-primary" href="https://calendly.com/regis-malonga/prise-de-contact" target="_blank" rel="noopener" data-i="tfBtn">Prendre rendez-vous</a></article>
+      <article class="plan"><h3 data-i="tf3n"></h3><p class="who2" data-i="tf3w"></p>
+        <div class="price"><small data-i="tfFrom"></small><b data-pm="990" data-py="693">990</b><span>€</span></div><p class="per" data-per></p>
+        <ul><li data-i="tf3g"></li><li data-i="tfUsers"></li><li data-i="tfDash"></li><li data-i="tfDelay"></li></ul>
+        <a class="btn btn-ghost" href="#contact" data-i="tfBtn3">Obtenir un devis</a></article>
+    </div>
+    <div class="opts2"><p data-i="tfOpt1"></p><p data-i="tfOpt2"></p></div>
+  </div>
+</section>
+
 <section class="block" id="avis">
   <div class="wrap">
     <div class="head">
@@ -487,6 +628,23 @@
       <a class="post" href="https://www.avatar-sales-academy.com/lms-transformez-votre-formation-en-une-experience-inoubliable/" target="_blank" rel="noopener"><img src="https://www.avatar-sales-academy.com/wp-content/uploads/2025/04/Facture-alternant.png" alt="" loading="lazy" width="300" height="169"><div><h3 lang="fr">Et si vous misiez sur la solution la plus pérenne ? L'Alternance !</h3><em data-i="blRead">Lire l'article →</em></div></a>
       <a class="post" href="https://www.avatar-sales-academy.com/quest-ce-quun-lms-et-pourquoi-est-il-essentiel/" target="_blank" rel="noopener"><img src="https://www.avatar-sales-academy.com/wp-content/uploads/2025/04/Gemini_Generated_Image_v3xdbcv3xdbcv3xd.png" alt="" loading="lazy" width="300" height="169"><div><h3 lang="fr">Comment mémoriser plus vite et plus longtemps, grâce au pouvoir de la répétition ?</h3><em data-i="blRead">Lire l'article →</em></div></a>
       <a class="post" href="https://www.avatar-sales-academy.com/formateurs-responsables-pedagogiques-reinventez-lapprentissage-avec-le-pouvoir-du-jeu%f0%9f%8e%ae/" target="_blank" rel="noopener"><img src="https://www.avatar-sales-academy.com/wp-content/uploads/2025/04/Gemini_Generated_Image_prhfvtprhfvtprhf.jpg" alt="" loading="lazy" width="300" height="169"><div><h3 lang="fr">Formateurs, responsables pédagogiques : réinventez l'apprentissage avec le pouvoir du jeu</h3><em data-i="blRead">Lire l'article →</em></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="head">
+      <span class="tag" data-i="fqTag">FAQ</span>
+      <h2 data-i="fqH2"></h2>
+    </div>
+    <div class="faq">
+      <details><summary data-i="q1"></summary><p data-i="a1"></p></details>
+      <details><summary data-i="q2"></summary><p data-i="a2"></p></details>
+      <details><summary data-i="q3"></summary><p data-i="a3"></p></details>
+      <details><summary data-i="q4"></summary><p data-i="a4"></p></details>
+      <details><summary data-i="q5"></summary><p data-i="a5"></p></details>
+      <details><summary data-i="q6"></summary><p data-i="a6"></p></details>
     </div>
   </div>
 </section>
@@ -524,6 +682,8 @@
   </div>
 </section>
 </main>
+
+<div class="stk" id="stk"><a class="btn btn-primary" href="https://calendly.com/regis-malonga/prise-de-contact" target="_blank" rel="noopener" data-i="stkCta">Prendre rendez-vous</a></div>
 
 <footer>
   <div class="wrap">
@@ -584,7 +744,7 @@ var DEMO_URL  = 'https://avatarsales.github.io/asa-quiz/avantpremiere.html';
 
 /* ---------- TEXTES ---------- */
 var T = {
-fr:{heroH1:"Entraînez intensivement vos futurs commerciaux <em>en conditions réelles</em>",heroTag:'Serious Games 3D pour la formation commerciale',vdTag:'En vidéo',vdSoon:'Vidéo bientôt disponible',pgTag:'Pilotage',pgH2:'Pilotez la progression de vos apprenants',pgP:'Un tableau de bord clair pour suivre les apprenants, les parcours terminés, la durée et les sessions de chaque groupe, directement dans notre LMS',pgChart:'Sessions par jour',pgRange:'14 derniers jours',k1:'Apprenants',k2:'Terminés',k3:'Durée',k4:'Progression',pdTag:'Focus pédagogique',pdH2:'Apprendre par la simulation : le cycle en 4 temps',c1h:'Vivre',c1p:'Le client 3D réagit : objection, hésitation, silence',c2h:'Décider',c2p:"L'apprenant choisit sa réponse, comme en rendez-vous",c3h:'Comprendre',c3p:'Feedback immédiat : jauge, score, bonnes pratiques',c4h:'Rejouer',c4p:"On recommence jusqu'à ancrer le bon réflexe",loop:"Boucle d'entraînement",avTag:'Témoignages',avH2:'Ils ont testé nos Serious Games',ptLab:'Nos partenaires',blH2:'Nos derniers articles',blRead:"Lire l'article →",ctTag:'Contact',ctH2:'Centre de formation ou entreprise ?',ctP:'Laissez-nous vos coordonnées, nous vous recontactons sous 48 h',ctRdv:'Prendre rendez-vous',fNom:'Nom *',fMail:'Email *',fTel:'Téléphone',fEtab:'Établissement',fMsg:'Message *',fReq:'* Données obligatoires',fSend:'Envoyer ma demande',fWait:'Envoi en cours',fOk:'Merci ! Votre demande est partie, nous vous recontactons sous 48 h',fKo:"Une erreur est survenue, réessayez ou écrivez-nous par email",ftP:'La plateforme Serious Games qui transforme la formation commerciale en expérience gamifiée',ftL:'Liens utiles',ftMl:'Mentions légales',ftPc:'Politique de confidentialité',quests:'Quêtes',navCta:'Essai gratuit',heroCta1:'Voir les 20 jeux',heroCta2:'Audit offert',st1:'jeux clé en main 3D',st2:'univers métier',st3:'personnalisable',
+fr:{"heroSub":"Des mises en situation métier SANS exploser votre budget 💸","heroCta":"Prendre rendez-vous","heroMicro":"Jeux prêts en 1 à 3 semaines · Il dynamise vos parcours, il ne remplace pas le formateur","baTag":"La transformation","baH2":"Passez de la théorie coûteuse à l'entraînement qui rapporte","baP":"Pourquoi choisir Avatar Sales Academy","baBefore":"Avant","baAfter":"Avec Avatar Sales Academy","ba1k":"Terrain","ba1b":"Théorie passive, les erreurs se font devant de vrais clients","ba1a":"Simulateur 3D : on se trompe sans risquer un seul client","ba2k":"Mémorisation","ba2b":"On oublie l'essentiel en quelques jours","ba2a":"Scores, feedback immédiat et répétition jusqu'au réflexe","ba3k":"Délai","ba3b":"Plusieurs mois pour un jeu sur mesure en agence","ba3a":"1 à 3 semaines pour un jeu prêt à l'emploi ou personnalisé","ba4k":"Budget","ba4b":"Des milliers d'euros par jeu, plus un LMS en supplément","ba4a":"Un abonnement clé en main, LMS inclus, sans frais cachés","ba5k":"Suivi","ba5b":"Corrections copie par copie, émargements à la main","ba5a":"Tableau de bord en temps réel et export CSV en un clic","baCta":"Prendre rendez-vous","whTag":"Pour qui","whH2":"Un outil qui dynamise vos parcours, il ne remplace pas le formateur","whP":"Vos formateurs gardent la main sur le débriefing et le coaching, le jeu prend en charge l'entraînement répété","wh1h":"CFA et écoles","wh1a":"Réduisez le décrochage avec une pédagogie qui donne envie","wh1b":"Différenciez votre établissement en portes ouvertes","wh1c":"LMS clé en main, sans ingénieur pédagogique","wh2h":"Commerciaux en entreprise","wh2a":"Intégrez vos nouveaux commerciaux plus vite grâce à l'onboarding gamifié","wh2b":"Entraînez objections et négociation avant le vrai rendez-vous","wh2c":"Suivez les scores de chaque commercial pour coacher là où ça compte","whCta1":"Parler de mon établissement","whCta2":"Former mon équipe commerciale","prcTag":"Comment ça marche","prcH2":"Opérationnel en 4 étapes","pc1d":"Jour 1","pc1h":"On échange","pc1p":"Nous cadrons vos objectifs et choisissons ensemble les jeux","pc2d":"1 à 3 semaines","pc2h":"On configure","pc2p":"Logo, vocabulaire et scénarios adaptés à votre métier","pc3d":"Dès la livraison","pc3h":"Vos apprenants jouent","pc3p":"En présentiel ou à distance, avec scoring automatique","pc4d":"En continu","pc4h":"Vous débriefez","pc4p":"Tableau de bord et export CSV, le formateur garde la main","tfTag":"Tarifs","tfH2":"Des mises en situation métier, un budget maîtrisé","tfP":"Abonnement clé en main, LMS inclus, sans frais cachés","tfM":"Mensuel","tfY":"Annuel · moins 30 %","tf1n":"Essentiel","tf1w":"Un formateur, une section ou une équipe commerciale","tf1g":"10 jeux au choix","tf2n":"Croissance","tf2w":"Un CFA, une école ou un service formation","tf2g":"20 jeux, tous les univers","tf2b":"Le plus choisi","tf3n":"Sur mesure","tf3w":"Un groupe, un réseau ou un projet spécifique","tf3g":"Jeux 100% sur mesure, personnalisation incluse","tfFrom":"dès","tfPerM":"par mois","tfPerY":"par mois, facturé à l'année","tfUsers":"Utilisateurs par palier","tfDash":"Tableau de bord et export CSV","tfCust":"Personnalisation en sus, sur devis","tfDelay":"Prêt en 1 à 3 semaines","tfBtn":"Prendre rendez-vous","tfBtn3":"Obtenir un devis","tfOpt1":"Option vocalisation des personnages : 390 € par jeu","tfOpt2":"Vous préférez posséder vos jeux ? L'achat de jeux à l'unité est possible, sur devis","fqTag":"FAQ","fqH2":"Vos questions, nos réponses","q1":"Combien ça coûte vraiment ?","a1":"Un abonnement clé en main, LMS inclus, dès 299 € par mois, avec 30 % de remise en annuel. La personnalisation et la vocalisation (390 € par jeu) sont en option.","q2":"En combien de temps puis-je démarrer ?","a2":"Entre 1 et 3 semaines pour un jeu prêt à l'emploi ou personnalisé à vos scénarios.","q3":"Le jeu remplace t il le formateur ?","a3":"Non. Il dynamise vos parcours : l'apprenant s'entraîne, le formateur débriefe et coache.","q4":"Faut il des compétences techniques ?","a4":"Aucune. Nous configurons tout, vos apprenants jouent depuis leur navigateur, en présentiel ou à distance.","q5":"Puis-je utiliser mon propre LMS ?","a5":"Oui, nos jeux sont compatibles SCORM, ou vous utilisez notre LMS intégré.","q6":"Mes données sont elles protégées ?","a6":"Oui, hébergement en France, conforme RGPD, aucun partage à des tiers.","stkCta":"Prendre rendez-vous",heroH1:"Entraînez intensivement vos futurs commerciaux <em>en conditions réelles</em>",heroTag:'Serious Games 3D pour la formation commerciale',vdTag:'En vidéo',vdSoon:'Vidéo bientôt disponible',pgTag:'Pilotage',pgH2:'Pilotez la progression de vos apprenants',pgP:'Un tableau de bord clair pour suivre les apprenants, les parcours terminés, la durée et les sessions de chaque groupe, directement dans notre LMS',pgChart:'Sessions par jour',pgRange:'14 derniers jours',k1:'Apprenants',k2:'Terminés',k3:'Durée',k4:'Progression',pdTag:'Focus pédagogique',pdH2:'Apprendre par la simulation : le cycle en 4 temps',c1h:'Vivre',c1p:'Le client 3D réagit : objection, hésitation, silence',c2h:'Décider',c2p:"L'apprenant choisit sa réponse, comme en rendez-vous",c3h:'Comprendre',c3p:'Feedback immédiat : jauge, score, bonnes pratiques',c4h:'Rejouer',c4p:"On recommence jusqu'à ancrer le bon réflexe",loop:"Boucle d'entraînement",avTag:'Témoignages',avH2:'Ils ont testé nos Serious Games',ptLab:'Nos partenaires',blH2:'Nos derniers articles',blRead:"Lire l'article →",ctTag:'Contact',ctH2:'Centre de formation ou entreprise ?',ctP:'Laissez-nous vos coordonnées, nous vous recontactons sous 48 h',ctRdv:'Prendre rendez-vous',fNom:'Nom *',fMail:'Email *',fTel:'Téléphone',fEtab:'Établissement',fMsg:'Message *',fReq:'* Données obligatoires',fSend:'Envoyer ma demande',fWait:'Envoi en cours',fOk:'Merci ! Votre demande est partie, nous vous recontactons sous 48 h',fKo:"Une erreur est survenue, réessayez ou écrivez-nous par email",ftP:'La plateforme Serious Games qui transforme la formation commerciale en expérience gamifiée',ftL:'Liens utiles',ftMl:'Mentions légales',ftPc:'Politique de confidentialité',quests:'Quêtes',navCta:'Essai gratuit',heroCta1:'Voir les 20 jeux',heroCta2:'Audit offert',st1:'jeux clé en main 3D',st2:'univers métier',st3:'personnalisable',
  mapTag:'Votre mission',mapH2:'5 quêtes pour débloquer le bonus',mapP:"Explorez le site comme un jeu : chaque quête accomplie remplit votre barre de progression",
  catTag:'Le catalogue',catH2:'+20 jeux disponibles - 6 univers',catP:'Cliquez sur une vignette pour découvrir le jeu',
  dgTag:'Générateur de scénario',dgH2:'Quel jeu pour vos apprenants ?',dgP:'Trois questions, et nous vous proposons les Serious Games les plus adaptés à votre besoin',
@@ -596,7 +756,7 @@ fr:{heroH1:"Entraînez intensivement vos futurs commerciaux <em>en conditions r�
  ranks:['À entraîner','Bon réflexe','Vendeur affûté','Closer'],
  qDone:'Quête accomplie',qTodo:'À faire',qOk:'Terminé',
  dStep:'Question',dAgain:'Recommencer',dResH:'Votre sélection',dResCta:'Recevoir la démo'},
-en:{heroH1:'Train your future sales people intensively <em>in real conditions</em>',heroTag:'3D Serious Games for sales training',vdTag:'On video',vdSoon:'Video coming soon',pgTag:'Monitoring',pgH2:'Track your learners\' progress',pgP:'A clear dashboard to follow learners, completed paths, duration and sessions for each group, directly in our LMS',pgChart:'Sessions per day',pgRange:'Last 14 days',k1:'Learners',k2:'Completed',k3:'Duration',k4:'Progress',pdTag:'Pedagogical focus',pdH2:'Learning through simulation: the 4-step cycle',c1h:'Experience',c1p:'The 3D customer reacts: objection, hesitation, silence',c2h:'Decide',c2p:'The learner chooses a reply, just like in a real meeting',c3h:'Understand',c3p:'Instant feedback: gauge, score, best practices',c4h:'Replay',c4p:'Start again until the right reflex sticks',loop:'Training loop',avTag:'Testimonials',avH2:'They tried our Serious Games',ptLab:'Our partners',blH2:'Latest articles',blRead:'Read the article (FR) →',ctTag:'Contact',ctH2:'Training centre or company?',ctP:'Leave us your details and we will get back to you within 48 hours',ctRdv:'Book a call',fNom:'Name *',fMail:'Email *',fTel:'Phone',fEtab:'Organisation',fMsg:'Message *',fReq:'* Required fields',fSend:'Send my request',fWait:'Sending',fOk:'Thank you! Your request has been sent, we will get back to you within 48 hours',fKo:'Something went wrong, please try again or email us',ftP:'The Serious Games platform that turns sales training into a gamified experience',ftL:'Useful links',ftMl:'Legal notice',ftPc:'Privacy policy',quests:'Quests',navCta:'Free trial',heroCta1:'See the 20 games',heroCta2:'Free audit',st1:'turnkey 3D games',st2:'business worlds',st3:'customisable',
+en:{"heroSub":"Real job scenarios WITHOUT blowing your budget 💸","heroCta":"Book a meeting","heroMicro":"Games ready in 1 to 3 weeks · It energises your courses, it does not replace the trainer","baTag":"The transformation","baH2":"From costly theory to training that pays off","baP":"Why choose Avatar Sales Academy","baBefore":"Before","baAfter":"With Avatar Sales Academy","ba1k":"Field impact","ba1b":"Passive theory, mistakes are made in front of real customers","ba1a":"3D simulator: learners fail safely, without risking a single customer","ba2k":"Retention","ba2b":"Most of it is forgotten within days","ba2a":"Scores, instant feedback and repetition until it becomes a reflex","ba3k":"Lead time","ba3b":"Several months for a custom game from an agency","ba3a":"1 to 3 weeks for a ready to use or customised game","ba4k":"Budget","ba4b":"Thousands of euros per game, plus an extra LMS","ba4a":"A turnkey subscription, LMS included, no hidden fees","ba5k":"Tracking","ba5b":"Copy by copy marking, manual attendance sheets","ba5a":"Real time dashboard and one click CSV export","baCta":"Book a meeting","whTag":"Who it is for","whH2":"A tool that energises your courses, it does not replace the trainer","whP":"Your trainers keep control of the debrief and coaching, the game handles repeated practice","wh1h":"Training centres and schools","wh1a":"Reduce dropout with teaching people want to follow","wh1b":"Stand out at open days","wh1c":"Turnkey LMS, no instructional designer needed","wh2h":"Sales teams in companies","wh2a":"Onboard new salespeople faster with gamified training","wh2b":"Practise objections and negotiation before the real meeting","wh2c":"Track each salesperson's scores to coach where it matters","whCta1":"Talk about my school","whCta2":"Train my sales team","prcTag":"How it works","prcH2":"Up and running in 4 steps","pc1d":"Day 1","pc1h":"We talk","pc1p":"We frame your goals and choose the games together","pc2d":"1 to 3 weeks","pc2h":"We configure","pc2p":"Logo, vocabulary and scenarios adapted to your trade","pc3d":"From delivery","pc3h":"Your learners play","pc3p":"On site or remote, with automatic scoring","pc4d":"Ongoing","pc4h":"You debrief","pc4p":"Dashboard and CSV export, the trainer stays in charge","tfTag":"Pricing","tfH2":"Real job scenarios, a controlled budget","tfP":"Turnkey subscription, LMS included, no hidden fees","tfM":"Monthly","tfY":"Yearly · 30% off","tf1n":"Essential","tf1w":"A trainer, a class or a sales team","tf1g":"10 games of your choice","tf2n":"Growth","tf2w":"A training centre, a school or a learning department","tf2g":"20 games, every universe","tf2b":"Most popular","tf3n":"Custom","tf3w":"A group, a network or a specific project","tf3g":"100% custom games, customisation included","tfFrom":"from","tfPerM":"per month","tfPerY":"per month, billed yearly","tfUsers":"Users by tier","tfDash":"Dashboard and CSV export","tfCust":"Customisation extra, on quote","tfDelay":"Ready in 1 to 3 weeks","tfBtn":"Book a meeting","tfBtn3":"Get a quote","tfOpt1":"Voice-over option for characters: €390 per game","tfOpt2":"Prefer to own your games? Buying single games is possible, on quote","fqTag":"FAQ","fqH2":"Your questions, our answers","q1":"How much does it really cost?","a1":"A turnkey subscription, LMS included, from €299 per month, with 30% off when billed yearly. Customisation and voice-over (€390 per game) are optional.","q2":"How fast can I start?","a2":"Between 1 and 3 weeks for a ready to use game or one customised to your scenarios.","q3":"Does the game replace the trainer?","a3":"No. It energises your courses: learners practise, the trainer debriefs and coaches.","q4":"Do I need technical skills?","a4":"None. We set everything up and learners play from their browser, on site or remote.","q5":"Can I use my own LMS?","a5":"Yes, our games are SCORM compatible, or you can use our built in LMS.","q6":"Is my data protected?","a6":"Yes, hosted in France, GDPR compliant, never shared with third parties.","stkCta":"Book a meeting",heroH1:'Train your future sales people intensively <em>in real conditions</em>',heroTag:'3D Serious Games for sales training',vdTag:'On video',vdSoon:'Video coming soon',pgTag:'Monitoring',pgH2:'Track your learners\' progress',pgP:'A clear dashboard to follow learners, completed paths, duration and sessions for each group, directly in our LMS',pgChart:'Sessions per day',pgRange:'Last 14 days',k1:'Learners',k2:'Completed',k3:'Duration',k4:'Progress',pdTag:'Pedagogical focus',pdH2:'Learning through simulation: the 4-step cycle',c1h:'Experience',c1p:'The 3D customer reacts: objection, hesitation, silence',c2h:'Decide',c2p:'The learner chooses a reply, just like in a real meeting',c3h:'Understand',c3p:'Instant feedback: gauge, score, best practices',c4h:'Replay',c4p:'Start again until the right reflex sticks',loop:'Training loop',avTag:'Testimonials',avH2:'They tried our Serious Games',ptLab:'Our partners',blH2:'Latest articles',blRead:'Read the article (FR) →',ctTag:'Contact',ctH2:'Training centre or company?',ctP:'Leave us your details and we will get back to you within 48 hours',ctRdv:'Book a call',fNom:'Name *',fMail:'Email *',fTel:'Phone',fEtab:'Organisation',fMsg:'Message *',fReq:'* Required fields',fSend:'Send my request',fWait:'Sending',fOk:'Thank you! Your request has been sent, we will get back to you within 48 hours',fKo:'Something went wrong, please try again or email us',ftP:'The Serious Games platform that turns sales training into a gamified experience',ftL:'Useful links',ftMl:'Legal notice',ftPc:'Privacy policy',quests:'Quests',navCta:'Free trial',heroCta1:'See the 20 games',heroCta2:'Free audit',st1:'turnkey 3D games',st2:'business worlds',st3:'customisable',
  mapTag:'Your mission',mapH2:'5 quests to unlock the bonus',mapP:'Explore the site like a game: each completed quest fills your progress bar',
  catTag:'The catalogue',catH2:'20+ games available - 6 worlds',catP:'Click a thumbnail to discover the game',
  dgTag:'Scenario generator',dgH2:'Which game for your learners?',dgP:'Three questions, and we suggest the Serious Games that best fit your need',
@@ -608,7 +768,7 @@ en:{heroH1:'Train your future sales people intensively <em>in real conditions</e
  ranks:['Needs practice','Good instinct','Sharp seller','Closer'],
  qDone:'Quest complete',qTodo:'To do',qOk:'Done',
  dStep:'Question',dAgain:'Start over',dResH:'Your selection',dResCta:'Get the demo'},
-es:{heroH1:'Entrene intensivamente a sus futuros comerciales <em>en condiciones reales</em>',heroTag:'Serious Games 3D para la formación comercial',vdTag:'En vídeo',vdSoon:'Vídeo próximamente',pgTag:'Seguimiento',pgH2:'Siga el progreso de sus alumnos',pgP:'Un panel claro para seguir a los alumnos, los recorridos terminados, la duración y las sesiones de cada grupo, directamente en nuestro LMS',pgChart:'Sesiones por día',pgRange:'Últimos 14 días',k1:'Alumnos',k2:'Terminados',k3:'Duración',k4:'Progreso',pdTag:'Enfoque pedagógico',pdH2:'Aprender por simulación: el ciclo en 4 tiempos',c1h:'Vivir',c1p:'El cliente 3D reacciona: objeción, duda, silencio',c2h:'Decidir',c2p:'El alumno elige su respuesta, como en una reunión',c3h:'Comprender',c3p:'Feedback inmediato: indicador, puntuación, buenas prácticas',c4h:'Repetir',c4p:'Se vuelve a empezar hasta fijar el buen reflejo',loop:'Bucle de entrenamiento',avTag:'Testimonios',avH2:'Han probado nuestros Serious Games',ptLab:'Nuestros socios',blH2:'Últimos artículos',blRead:'Leer el artículo (FR) →',ctTag:'Contacto',ctH2:'¿Centro de formación o empresa?',ctP:'Déjenos sus datos y le contactaremos en 48 horas',ctRdv:'Reservar una cita',fNom:'Nombre *',fMail:'Email *',fTel:'Teléfono',fEtab:'Centro',fMsg:'Mensaje *',fReq:'* Datos obligatorios',fSend:'Enviar mi solicitud',fWait:'Enviando',fOk:'¡Gracias! Su solicitud ha sido enviada, le contactaremos en 48 horas',fKo:'Se ha producido un error, inténtelo de nuevo o escríbanos por email',ftP:'La plataforma de Serious Games que convierte la formación comercial en una experiencia gamificada',ftL:'Enlaces útiles',ftMl:'Aviso legal',ftPc:'Política de privacidad',quests:'Misiones',navCta:'Prueba gratis',heroCta1:'Ver los 20 juegos',heroCta2:'Auditoría gratis',st1:'juegos 3D llave en mano',st2:'universos',st3:'personalizable',
+es:{"heroSub":"Simulaciones de situaciones reales SIN reventar su presupuesto 💸","heroCta":"Reservar una reunión","heroMicro":"Juegos listos en 1 a 3 semanas · Dinamiza sus cursos, no sustituye al formador","baTag":"La transformación","baH2":"De la teoría cara al entrenamiento que da resultados","baP":"Por qué elegir Avatar Sales Academy","baBefore":"Antes","baAfter":"Con Avatar Sales Academy","ba1k":"Impacto en el terreno","ba1b":"Teoría pasiva, los errores se cometen ante clientes reales","ba1a":"Simulador 3D: se equivocan sin arriesgar ni un solo cliente","ba2k":"Memorización","ba2b":"Se olvida lo esencial en pocos días","ba2a":"Puntuaciones, feedback inmediato y repetición hasta el reflejo","ba3k":"Plazo","ba3b":"Varios meses para un juego a medida en agencia","ba3a":"1 a 3 semanas para un juego listo o personalizado","ba4k":"Presupuesto","ba4b":"Miles de euros por juego, más un LMS aparte","ba4a":"Una suscripción llave en mano, LMS incluido, sin costes ocultos","ba5k":"Seguimiento","ba5b":"Correcciones una a una, listas de asistencia a mano","ba5a":"Panel en tiempo real y exportación CSV con un clic","baCta":"Reservar una reunión","whTag":"Para quién","whH2":"Una herramienta que dinamiza sus cursos, no sustituye al formador","whP":"Sus formadores conservan el debriefing y el coaching, el juego se encarga del entrenamiento repetido","wh1h":"Centros de formación y escuelas","wh1a":"Reduzca el abandono con una pedagogía que apetece","wh1b":"Destaque en las jornadas de puertas abiertas","wh1c":"LMS llave en mano, sin ingeniero pedagógico","wh2h":"Equipos comerciales en empresa","wh2a":"Incorpore antes a sus nuevos comerciales con formación gamificada","wh2b":"Entrene objeciones y negociación antes de la reunión real","wh2c":"Siga la puntuación de cada comercial para entrenar donde importa","whCta1":"Hablar de mi centro","whCta2":"Formar a mi equipo comercial","prcTag":"Cómo funciona","prcH2":"Operativo en 4 pasos","pc1d":"Día 1","pc1h":"Hablamos","pc1p":"Definimos sus objetivos y elegimos juntos los juegos","pc2d":"1 a 3 semanas","pc2h":"Configuramos","pc2p":"Logo, vocabulario y escenarios adaptados a su oficio","pc3d":"Desde la entrega","pc3h":"Sus alumnos juegan","pc3p":"Presencial o a distancia, con puntuación automática","pc4d":"De forma continua","pc4h":"Usted hace el debriefing","pc4p":"Panel y exportación CSV, el formador sigue al mando","tfTag":"Tarifas","tfH2":"Situaciones reales, presupuesto controlado","tfP":"Suscripción llave en mano, LMS incluido, sin costes ocultos","tfM":"Mensual","tfY":"Anual · 30 % menos","tf1n":"Esencial","tf1w":"Un formador, un grupo o un equipo comercial","tf1g":"10 juegos a su elección","tf2n":"Crecimiento","tf2w":"Un centro de formación, una escuela o un servicio de formación","tf2g":"20 juegos, todos los universos","tf2b":"El más elegido","tf3n":"A medida","tf3w":"Un grupo, una red o un proyecto específico","tf3g":"Juegos 100% a medida, personalización incluida","tfFrom":"desde","tfPerM":"al mes","tfPerY":"al mes, facturado anualmente","tfUsers":"Usuarios por tramo","tfDash":"Panel y exportación CSV","tfCust":"Personalización aparte, con presupuesto","tfDelay":"Listo en 1 a 3 semanas","tfBtn":"Reservar una reunión","tfBtn3":"Pedir presupuesto","tfOpt1":"Opción de locución de los personajes: 390 € por juego","tfOpt2":"¿Prefiere ser propietario de sus juegos? La compra de juegos sueltos es posible, con presupuesto","fqTag":"FAQ","fqH2":"Sus preguntas, nuestras respuestas","q1":"¿Cuánto cuesta realmente?","a1":"Una suscripción llave en mano, LMS incluido, desde 299 € al mes, con 30 % de descuento en anual. La personalización y la locución (390 € por juego) son opcionales.","q2":"¿En cuánto tiempo puedo empezar?","a2":"Entre 1 y 3 semanas para un juego listo o personalizado con sus escenarios.","q3":"¿El juego sustituye al formador?","a3":"No. Dinamiza sus cursos: el alumno se entrena, el formador hace el debriefing y el coaching.","q4":"¿Hacen falta conocimientos técnicos?","a4":"Ninguno. Lo configuramos todo y los alumnos juegan desde el navegador, presencial o a distancia.","q5":"¿Puedo usar mi propio LMS?","a5":"Sí, nuestros juegos son compatibles con SCORM, o usted usa nuestro LMS integrado.","q6":"¿Están protegidos mis datos?","a6":"Sí, alojamiento en Francia, conforme al RGPD, sin compartir con terceros.","stkCta":"Reservar una reunión",heroH1:'Entrene intensivamente a sus futuros comerciales <em>en condiciones reales</em>',heroTag:'Serious Games 3D para la formación comercial',vdTag:'En vídeo',vdSoon:'Vídeo próximamente',pgTag:'Seguimiento',pgH2:'Siga el progreso de sus alumnos',pgP:'Un panel claro para seguir a los alumnos, los recorridos terminados, la duración y las sesiones de cada grupo, directamente en nuestro LMS',pgChart:'Sesiones por día',pgRange:'Últimos 14 días',k1:'Alumnos',k2:'Terminados',k3:'Duración',k4:'Progreso',pdTag:'Enfoque pedagógico',pdH2:'Aprender por simulación: el ciclo en 4 tiempos',c1h:'Vivir',c1p:'El cliente 3D reacciona: objeción, duda, silencio',c2h:'Decidir',c2p:'El alumno elige su respuesta, como en una reunión',c3h:'Comprender',c3p:'Feedback inmediato: indicador, puntuación, buenas prácticas',c4h:'Repetir',c4p:'Se vuelve a empezar hasta fijar el buen reflejo',loop:'Bucle de entrenamiento',avTag:'Testimonios',avH2:'Han probado nuestros Serious Games',ptLab:'Nuestros socios',blH2:'Últimos artículos',blRead:'Leer el artículo (FR) →',ctTag:'Contacto',ctH2:'¿Centro de formación o empresa?',ctP:'Déjenos sus datos y le contactaremos en 48 horas',ctRdv:'Reservar una cita',fNom:'Nombre *',fMail:'Email *',fTel:'Teléfono',fEtab:'Centro',fMsg:'Mensaje *',fReq:'* Datos obligatorios',fSend:'Enviar mi solicitud',fWait:'Enviando',fOk:'¡Gracias! Su solicitud ha sido enviada, le contactaremos en 48 horas',fKo:'Se ha producido un error, inténtelo de nuevo o escríbanos por email',ftP:'La plataforma de Serious Games que convierte la formación comercial en una experiencia gamificada',ftL:'Enlaces útiles',ftMl:'Aviso legal',ftPc:'Política de privacidad',quests:'Misiones',navCta:'Prueba gratis',heroCta1:'Ver los 20 juegos',heroCta2:'Auditoría gratis',st1:'juegos 3D llave en mano',st2:'universos',st3:'personalizable',
  mapTag:'Su misión',mapH2:'5 misiones para desbloquear el bonus',mapP:'Explore el sitio como un juego: cada misión cumplida llena su barra de progreso',
  catTag:'El catálogo',catH2:'+20 juegos disponibles - 6 universos',catP:'Haga clic en una miniatura para descubrir el juego',
  dgTag:'Generador de escenario',dgH2:'¿Qué juego para sus alumnos?',dgP:'Tres preguntas, y le proponemos los Serious Games más adecuados a su necesidad',
@@ -697,7 +857,7 @@ function applyLang(){
   document.documentElement.lang=lang;
   document.querySelectorAll('[data-i]').forEach(function(e){var v=L(e.dataset.i);if(v!=null)e.innerHTML=v;});
   document.querySelectorAll('.langs button').forEach(function(b){b.classList.toggle('on',b.dataset.lang===lang);});
-  renderPath();renderChips();renderRail();renderArcade();renderDiag();renderBonus();resetMotion();
+  renderPath();renderChips();renderRail();renderArcade();renderDiag();renderBonus();resetMotion();renderBill();
 }
 document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){lang=b.dataset.lang;save();applyLang();});});
 
@@ -842,6 +1002,21 @@ $('#vplay').addEventListener('click',function(){
   else{n=document.createElement('video');n.src=MV;n.controls=true;n.autoplay=true;n.setAttribute('playsinline','');}
   f.innerHTML='';f.appendChild(n);
 });
+
+/* ---------- TARIFS : mensuel / annuel + CTA mobile ---------- */
+var bill='m';
+function renderBill(){
+  document.querySelectorAll('[data-bill]').forEach(function(b){b.classList.toggle('on',b.dataset.bill===bill);});
+  document.querySelectorAll('.plan .price b').forEach(function(b){b.textContent=bill==='y'?b.dataset.py:b.dataset.pm;});
+  document.querySelectorAll('[data-per]').forEach(function(p){p.textContent=L(bill==='y'?'tfPerY':'tfPerM');});
+}
+document.querySelectorAll('[data-bill]').forEach(function(b){
+  b.addEventListener('click',function(){bill=b.dataset.bill;renderBill();});
+  b.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();bill=b.dataset.bill;renderBill();}});
+});
+var stk=$('#stk');
+function stkUpdate(){if(!stk)return;var y=window.pageYOffset||0,c=$('#contact'),inC=c&&c.getBoundingClientRect().top<window.innerHeight*0.6;stk.classList.toggle('on',y>520&&!inC);}
+window.addEventListener('scroll',stkUpdate,{passive:true});
 
 load();applyLang();
 })();
